@@ -1,3 +1,8 @@
+What is Footprints?
+Get it installed.
+
+Go look for issues (label: beginner; enhancement); or create your own
+
 This is a draft for the desiderata list that we would like to put on the Footprints wiki:
 
 # Essential for usability: Crowdsourcing
