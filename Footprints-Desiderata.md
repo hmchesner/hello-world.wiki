@@ -9,7 +9,7 @@ Estimated time: 52 hours
 Estimated time: 21 hours
 - Check box for censorship. This is for books which have censorship (i.e. crossed out text) rather than a censor's signature.
 Estimated time: 7 hours
-- Auto-create narrative. This would auto-create a "narrative" for each footprint, based on the existing information and a template.  (Sample Template: "According to a [Evidence Type], [Owner] owned a copy of [Imprint title (Place of publication, date of publication)] in [Footprint Place] in [Footprint Date])".  If a narrative could not be created, the footprint would be flagged for review.
+- Auto-create narrative. This would auto-create a "narrative" for each footprint, based on the existing information and a template.  (Sample Template: "According to a [Evidence Type], [Owner] owned a copy of [Imprint title (Place of publication, date of publication)] in [Footprint Place] in [Footprint Date])."  If a narrative could not be created, the footprint would be flagged for review.
 Estimated time: ?
 
 
