@@ -1,4 +1,5 @@
 https://github.com/ccnmtl/footprints/blob/master/ENHANCEMENT_TEMPLATE.md - clarify
+Add a label for "draft"
 
 Go look for issues (label: beginner; enhancement); or create your own
 
