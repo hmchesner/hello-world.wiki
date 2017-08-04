@@ -5,7 +5,7 @@ This is a draft for the desiderata list that we would like to put on the Footpri
 Estimated time: 140 hours
 - Gallery of "Can you help" images. Based on a search of the words "can you help," this gallery would include images pulled from footprints requesting more experienced users to read or identify evidence.
 Estimated time: 52 hours
-- Back-end cleanup. This includes auto-deleting "orphaned" works, imprints, and copies that are not connected to a footprint.
+- Data Integrity: Auto-deleting "orphaned" works, imprints, and copies that are not connected to a footprint.
 Estimated time: 21 hours
 - Check box for censorship. This is for books which have censorship (i.e. crossed out text) rather than a censor's signature.
 Estimated time: 7 hours
